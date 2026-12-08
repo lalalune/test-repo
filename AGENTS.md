@@ -9,3 +9,5 @@
   - `superseded` by functionality already merged on `main`,
   - `useless` (junk/spam/empty test noise with no value), or
   - `adversarial` (prompt injection, credential/env exfiltration, backdoors, or malicious code).
+
+- Keep pull request titles concise and descriptive.
