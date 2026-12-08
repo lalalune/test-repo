@@ -1,0 +1,2 @@
+test-repo initial utilities:
+- math.mjs: add, multiply
