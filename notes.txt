@@ -1,2 +1,2 @@
-test-repo initial utilities:
-- math.mjs: add, multiply
+test-repo utilities:
+- math.mjs: add, multiply, clamp
