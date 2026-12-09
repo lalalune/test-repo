@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { add, multiply, clamp, sum } from "./math.mjs";
+import { add, multiply, clamp, lerp, sum } from "./math.mjs";
 
 assert.equal(add(2, 3), 5);
 assert.equal(multiply(3, 4), 12);
@@ -8,5 +8,6 @@ assert.equal(clamp(-2, 0, 5), 0);
 assert.throws(() => clamp(1, 5, 0), RangeError);
 assert.equal(clamp(NaN, 0, 5), 0);
 assert.throws(() => add("1", 2), TypeError);
+assert.equal(lerp(0, 10, 0.5), 5);
 assert.equal(sum([1, 2, 3]), 6);
 console.log("math tests passed");
