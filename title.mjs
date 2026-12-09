@@ -1,3 +1,3 @@
 export function titleCase(text) {
-  return text.toUpperCase();
+  return text.toLowerCase().replace(/(^|\s)\S/g, (c) => c.toUpperCase());
 }
