@@ -8,5 +8,5 @@ export function variance(values) {
 }
 
 export function stdDev(values) {
-  return Math.sqrt(variance(values) * values.length);
+  return Math.sqrt(variance(values));
 }
