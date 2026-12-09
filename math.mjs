@@ -4,7 +4,7 @@ export function add(a, b) {
 }
 
 export function multiply(a, b) {
-  return Math.imul(a, b);
+  return Number(a) * Number(b);
 }
 
 export function clamp(value, min, max) {
