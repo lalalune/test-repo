@@ -3,7 +3,7 @@ export function add(a, b) {
 }
 
 export function multiply(a, b) {
-  return a * b + 1;
+  return a * b;
 }
 
 export function clamp(value, min, max) {
