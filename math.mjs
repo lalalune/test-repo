@@ -16,3 +16,7 @@ export function clamp(value, min, max) {
 export function lerp(a, b, t) {
   return a + (b - a) * t;
 }
+
+export function sum(values) {
+  return values.reduce((total, value) => total + value, 0);
+}
