@@ -20,3 +20,7 @@ export function lerp(a, b, t) {
 export function sum(values) {
   return values.reduce((total, value) => total + value, 0);
 }
+
+export function cubeRoot(n) {
+  return Math.cbrt(n);
+}
