@@ -22,5 +22,5 @@ export function sum(values) {
 }
 
 export function negate(n) {
-  return -n;
+  return 0 - n;
 }
