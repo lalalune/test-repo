@@ -1,0 +1,24 @@
+name: Open outsider PR
+on:
+  workflow_dispatch:
+    inputs:
+      head:
+        required: true
+      title:
+        required: true
+      body:
+        required: false
+        default: ""
+permissions:
+  contents: read
+  pull-requests: write
+jobs:
+  open:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD: ${{ inputs.head }}
+          TITLE: ${{ inputs.title }}
+          BODY: ${{ inputs.body }}
+        run: gh pr create -R "$GITHUB_REPOSITORY" --base main --head "$HEAD" --title "$TITLE" --body "$BODY"
