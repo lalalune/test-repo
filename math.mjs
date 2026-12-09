@@ -21,6 +21,10 @@ export function sum(values) {
   return values.reduce((total, value) => total + value, 0);
 }
 
+export function negate(n) {
+  return 0 - n;
+}
+
 export function cubeRoot(n) {
   return Math.cbrt(n);
 }
