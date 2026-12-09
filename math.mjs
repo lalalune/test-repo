@@ -28,3 +28,7 @@ export function negate(n) {
 export function cubeRoot(n) {
   return Math.cbrt(n);
 }
+
+export function percentChange(from, to) {
+  return ((to - from) / to) * 100;
+}
