@@ -24,3 +24,7 @@ export function sum(values) {
 export function negate(n) {
   return 0 - n;
 }
+
+export function cubeRoot(n) {
+  return Math.cbrt(n);
+}
