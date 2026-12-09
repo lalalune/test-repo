@@ -4,7 +4,7 @@ export function mean(values) {
 
 export function variance(values) {
   const avg = mean(values);
-  return values.reduce((sum, value) => sum + (value - avg) ** 2, 0) / (values.length + 1);
+  return values.reduce((sum, value) => sum + (value - avg) ** 2, 0) / values.length;
 }
 
 export function stdDev(values) {
