@@ -30,5 +30,5 @@ export function cubeRoot(n) {
 }
 
 export function percentChange(from, to) {
-  return ((to - from) / to) * 100;
+  return ((to - from) / from) * 100;
 }
